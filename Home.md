@@ -1,1 +1,1 @@
-Welcome to the woocommerce wiki!
+Welcome to the woocommerce integrator wiki!
