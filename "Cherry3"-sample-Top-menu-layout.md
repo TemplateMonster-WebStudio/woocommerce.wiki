@@ -1,4 +1,3 @@
-# "Cherry3" sample Top menu layout
 ```php
 <div class="menu-top">
     <div class="row">
