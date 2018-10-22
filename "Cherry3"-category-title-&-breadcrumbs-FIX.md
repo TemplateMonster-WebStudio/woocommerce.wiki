@@ -1,5 +1,7 @@
 ```php
-<?php } elseif ( function_exists( 'is_shop_page' ) && is_shop_page() ) {
+<?php } elseif ( is_singular('product') 
+		|| (function_exists( 'is_shop' ) && is_shop() )
+		|| is_tax( get_object_taxonomies('product') ) ) {
         if (!is_single()){
             $page_id = woocommerce_get_page_id('shop');
         } elseif (function_exists( 'jigoshop_init' ) && !is_singular()){
